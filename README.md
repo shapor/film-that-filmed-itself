@@ -41,8 +41,8 @@ Each strip is eight frames, one every 2.5 seconds. Full-size final frames are in
 
 All four ran on one machine on 14 December 2026, each in its own terminal window, started and
 watched from a phone with [tmux-rc](https://github.com/querystory/tmux-rc), an open-source tool
-for steering coding agents in tmux. Three of the four were started with its side-by-side feature,
-which sends one prompt to several agents, each in its own git worktree.
+for steering coding agents in tmux. Two of the four were started with its side-by-side feature, which
+sends one prompt to several agents, each in its own git worktree.
 
 ## Honest notes
 
@@ -50,5 +50,3 @@ which sends one prompt to several agents, each in its own git worktree.
 - Nothing here was edited after hand-in. In the logs, the home directory and one private URL
   were replaced with placeholders; nothing else was changed.
 - The agents wrote all of the code in these folders. It is provided as is.
-- Not every agent kept every rule equally well; read each log against its video before
-  drawing conclusions about any one model.
