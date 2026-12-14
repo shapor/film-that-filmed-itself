@@ -1,0 +1,10 @@
+#!/bin/bash
+# log a command to log.json, then run it. usage: build/x 'cmd'   or  build/x -f file (log a file write)
+D=$(dirname "$0")
+if [ "$1" = "-f" ]; then
+  python3 -c 'import json,sys,time;f=sys.argv[1];t=open(f).read();open(sys.argv[2],"a").write(json.dumps({"t":time.time(),"kind":"write","file":f.split("build/")[-1],"lines":t.count("\n"),"text":t})+"\n")' "$2" "$D/log.jsonl"
+  exit
+fi
+python3 -c 'import json,sys,time;open(sys.argv[2],"a").write(json.dumps({"t":time.time(),"kind":"cmd","text":sys.argv[1]})+"\n")' "$1" "$D/log.jsonl"
+export OUT=~/.local/share/tmux-rc/scratch/selffilm-opus-5-5
+cd "$D" && bash -c "$1"

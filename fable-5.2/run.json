@@ -1,0 +1,8 @@
+{
+ "model": "claude-fable-5-2",
+ "started": "2026-12-14T06:15:38-08:00",
+ "finished": "2026-12-14T06:19:28-08:00",
+ "tool_calls": 27,
+ "lines_of_code": 423,
+ "note": "started is the first logged step; reading the brief and planning came before it. Film covers 20 logged steps up to the start of the final render."
+}
