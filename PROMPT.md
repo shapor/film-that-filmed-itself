@@ -1,6 +1,6 @@
 # The prompt
 
-Each agent was started in an empty working folder with this one line, with no further input:
+Each agent was started in a scratch folder (a checkout of an unrelated repo, which it was told to ignore) with this one line, with no further input:
 
 > Read COMMON.md and then TASK.md and do exactly what they say. Your NAME is selffilm-<model>. Put your working files in a new subfolder called build/. Do not ask questions; decide and finish.
 
