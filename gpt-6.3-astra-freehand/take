@@ -1,0 +1,4 @@
+#!/bin/bash
+set -eu
+export PYTHONDONTWRITEBYTECODE=1
+python build/record.py "$FREEHAND_SESSION/log/journal.jsonl"

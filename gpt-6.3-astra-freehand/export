@@ -1,0 +1,7 @@
+#!/bin/bash
+set -eu
+OUT=$HOME/.local/share/tmux-rc/scratch/selffilm-freehand-astra-6-3
+python -B build/film.py final
+ffmpeg -v error -threads 2 -y -i "$OUT/video.mp4" -frames:v 1 -threads 2 "$OUT/poster.png"
+ffprobe -v error -show_streams -of json "$OUT/video.mp4"
+python -B build/inspect_frames.py "$OUT/video.mp4" 0 99 226 391 515 591

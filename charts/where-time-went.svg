@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="640" height="512" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Where the time went">
+<rect width="640" height="512" fill="#FFFFFF"/>
+<text x="24" y="38" font-size="22" font-weight="700" fill="#111827">Where the time went</text>
+<text x="24" y="62" font-size="14" fill="#4B5563">One bar per session, to scale. Line below: the span the film's clock covers.</text>
+<rect x="24" y="78" width="14" height="14" rx="3" fill="#1F2937"/>
+<text x="44" y="90" font-size="13" fill="#111827">Write code</text>
+<rect x="132.0" y="78" width="14" height="14" rx="3" fill="#DC2626"/>
+<text x="152.0" y="90" font-size="13" fill="#111827">Render the video</text>
+<rect x="284.4" y="78" width="14" height="14" rx="3" fill="#F59E0B"/>
+<text x="304.4" y="90" font-size="13" fill="#111827">Look at frames</text>
+<rect x="422.0" y="78" width="14" height="14" rx="3" fill="#CBD5E1"/>
+<text x="442.0" y="90" font-size="13" fill="#111827">Read, run, report</text>
+<line x1="170.0" y1="106" x2="170.0" y2="468" stroke="#E5E7EB"/>
+<text x="170.0" y="498" font-size="12" fill="#4B5563" text-anchor="middle">0 min</text>
+<line x1="233.7" y1="106" x2="233.7" y2="468" stroke="#E5E7EB"/>
+<text x="233.7" y="498" font-size="12" fill="#4B5563" text-anchor="middle">2</text>
+<line x1="297.4" y1="106" x2="297.4" y2="468" stroke="#E5E7EB"/>
+<text x="297.4" y="498" font-size="12" fill="#4B5563" text-anchor="middle">4</text>
+<line x1="361.1" y1="106" x2="361.1" y2="468" stroke="#E5E7EB"/>
+<text x="361.1" y="498" font-size="12" fill="#4B5563" text-anchor="middle">6</text>
+<line x1="424.8" y1="106" x2="424.8" y2="468" stroke="#E5E7EB"/>
+<text x="424.8" y="498" font-size="12" fill="#4B5563" text-anchor="middle">8</text>
+<line x1="488.5" y1="106" x2="488.5" y2="468" stroke="#E5E7EB"/>
+<text x="488.5" y="498" font-size="12" fill="#4B5563" text-anchor="middle">10</text>
+<line x1="552.2" y1="106" x2="552.2" y2="468" stroke="#E5E7EB"/>
+<text x="552.2" y="498" font-size="12" fill="#4B5563" text-anchor="middle">12</text>
+<rect x="24" y="125" width="8" height="34" rx="2" fill="#C2410C"/>
+<text x="40" y="140" font-size="15" font-weight="700" fill="#111827">Opus 5.5</text>
+<text x="40" y="157" font-size="12.5" fill="#4B5563">Claude Code</text>
+<rect x="170.0" y="128" width="3.3" height="24" fill="#CBD5E1"/>
+<rect x="173.3" y="128" width="9.1" height="24" fill="#1F2937"/>
+<rect x="182.4" y="128" width="27.3" height="24" fill="#CBD5E1"/>
+<rect x="209.6" y="128" width="27.0" height="24" fill="#1F2937"/>
+<rect x="236.7" y="128" width="18.8" height="24" fill="#DC2626"/>
+<rect x="255.5" y="128" width="10.1" height="24" fill="#F59E0B"/>
+<rect x="265.5" y="128" width="4.7" height="24" fill="#1F2937"/>
+<rect x="270.2" y="128" width="13.0" height="24" fill="#DC2626"/>
+<rect x="283.2" y="128" width="7.7" height="24" fill="#F59E0B"/>
+<rect x="290.9" y="128" width="5.0" height="24" fill="#1F2937"/>
+<rect x="296.0" y="128" width="2.6" height="24" fill="#CBD5E1"/>
+<rect x="298.6" y="128" width="4.9" height="24" fill="#CBD5E1"/>
+<line x1="181.7" y1="159" x2="275.1" y2="159" stroke="#C2410C" stroke-width="4"/>
+<text x="311.4" y="145" font-size="13" font-weight="700" fill="#111827">4:11</text>
+<rect x="24" y="183" width="8" height="34" rx="2" fill="#7C3AED"/>
+<text x="40" y="198" font-size="15" font-weight="700" fill="#111827">Fable 5.2</text>
+<text x="40" y="215" font-size="12.5" fill="#4B5563">Claude Code</text>
+<rect x="170.0" y="186" width="1.3" height="24" fill="#CBD5E1"/>
+<rect x="171.3" y="186" width="118.3" height="24" fill="#1F2937"/>
+<rect x="289.6" y="186" width="3.8" height="24" fill="#F59E0B"/>
+<rect x="293.4" y="186" width="6.7" height="24" fill="#CBD5E1"/>
+<rect x="300.1" y="186" width="4.3" height="24" fill="#1F2937"/>
+<rect x="304.4" y="186" width="8.7" height="24" fill="#CBD5E1"/>
+<rect x="313.0" y="186" width="0.6" height="24" fill="#1F2937"/>
+<rect x="313.1" y="186" width="24.3" height="24" fill="#DC2626"/>
+<rect x="337.4" y="186" width="10.3" height="24" fill="#F59E0B"/>
+<rect x="347.7" y="186" width="5.8" height="24" fill="#1F2937"/>
+<rect x="353.5" y="186" width="4.5" height="24" fill="#CBD5E1"/>
+<line x1="231.3" y1="217" x2="318.8" y2="217" stroke="#7C3AED" stroke-width="4"/>
+<text x="366.1" y="203" font-size="13" font-weight="700" fill="#111827">5:54</text>
+<rect x="24" y="241" width="8" height="34" rx="2" fill="#2563EB"/>
+<text x="40" y="256" font-size="15" font-weight="700" fill="#111827">Gemini 4 Neon</text>
+<text x="40" y="273" font-size="12.5" fill="#4B5563">Antigravity CLI</text>
+<rect x="170.0" y="244" width="122.6" height="24" fill="#CBD5E1"/>
+<rect x="292.6" y="244" width="10.1" height="24" fill="#1F2937"/>
+<rect x="302.7" y="244" width="19.6" height="24" fill="#CBD5E1"/>
+<rect x="322.3" y="244" width="11.1" height="24" fill="#DC2626"/>
+<rect x="333.5" y="244" width="13.3" height="24" fill="#F59E0B"/>
+<rect x="346.7" y="244" width="13.3" height="24" fill="#1F2937"/>
+<rect x="360.0" y="244" width="15.9" height="24" fill="#DC2626"/>
+<rect x="375.9" y="244" width="10.6" height="24" fill="#F59E0B"/>
+<rect x="386.6" y="244" width="8.0" height="24" fill="#1F2937"/>
+<rect x="394.5" y="244" width="15.4" height="24" fill="#DC2626"/>
+<rect x="409.9" y="244" width="12.2" height="24" fill="#F59E0B"/>
+<rect x="422.1" y="244" width="9.6" height="24" fill="#CBD5E1"/>
+<rect x="431.7" y="244" width="14.9" height="24" fill="#1F2937"/>
+<rect x="446.5" y="244" width="3.7" height="24" fill="#CBD5E1"/>
+<rect x="450.2" y="244" width="7.3" height="24" fill="#CBD5E1"/>
+<line x1="170.0" y1="275" x2="398.8" y2="275" stroke="#2563EB" stroke-width="4"/>
+<text x="465.5" y="261" font-size="13" font-weight="700" fill="#111827">9:02</text>
+<rect x="24" y="299" width="8" height="34" rx="2" fill="#15803D"/>
+<text x="40" y="314" font-size="15" font-weight="700" fill="#111827">GPT-6.3 Astra</text>
+<text x="40" y="331" font-size="12.5" fill="#4B5563">Codex CLI, run 1</text>
+<rect x="170.0" y="302" width="8.0" height="24" fill="#CBD5E1"/>
+<rect x="178.0" y="302" width="19.2" height="24" fill="#1F2937"/>
+<rect x="197.2" y="302" width="11.7" height="24" fill="#CBD5E1"/>
+<rect x="208.9" y="302" width="36.0" height="24" fill="#1F2937"/>
+<rect x="244.9" y="302" width="8.8" height="24" fill="#CBD5E1"/>
+<rect x="253.7" y="302" width="24.0" height="24" fill="#1F2937"/>
+<rect x="277.7" y="302" width="1.7" height="24" fill="#F59E0B"/>
+<rect x="279.4" y="302" width="4.0" height="24" fill="#CBD5E1"/>
+<rect x="283.4" y="302" width="6.8" height="24" fill="#1F2937"/>
+<rect x="290.2" y="302" width="7.1" height="24" fill="#F59E0B"/>
+<rect x="297.3" y="302" width="15.4" height="24" fill="#1F2937"/>
+<rect x="312.7" y="302" width="3.7" height="24" fill="#F59E0B"/>
+<rect x="316.4" y="302" width="15.4" height="24" fill="#CBD5E1"/>
+<rect x="331.8" y="302" width="31.2" height="24" fill="#1F2937"/>
+<rect x="363.0" y="302" width="2.5" height="24" fill="#CBD5E1"/>
+<rect x="365.5" y="302" width="1.3" height="24" fill="#F59E0B"/>
+<rect x="366.9" y="302" width="5.0" height="24" fill="#DC2626"/>
+<rect x="371.9" y="302" width="5.2" height="24" fill="#CBD5E1"/>
+<rect x="377.1" y="302" width="7.7" height="24" fill="#1F2937"/>
+<rect x="384.9" y="302" width="4.3" height="24" fill="#CBD5E1"/>
+<rect x="389.2" y="302" width="4.0" height="24" fill="#1F2937"/>
+<rect x="393.1" y="302" width="6.5" height="24" fill="#CBD5E1"/>
+<rect x="399.6" y="302" width="5.3" height="24" fill="#F59E0B"/>
+<rect x="404.9" y="302" width="5.4" height="24" fill="#CBD5E1"/>
+<rect x="410.2" y="302" width="17.6" height="24" fill="#F59E0B"/>
+<rect x="427.8" y="302" width="19.3" height="24" fill="#CBD5E1"/>
+<rect x="447.2" y="302" width="10.2" height="24" fill="#F59E0B"/>
+<rect x="457.4" y="302" width="6.2" height="24" fill="#CBD5E1"/>
+<rect x="463.6" y="302" width="7.0" height="24" fill="#F59E0B"/>
+<rect x="470.5" y="302" width="6.2" height="24" fill="#1F2937"/>
+<rect x="476.7" y="302" width="2.8" height="24" fill="#CBD5E1"/>
+<rect x="479.5" y="302" width="8.3" height="24" fill="#1F2937"/>
+<rect x="487.8" y="302" width="4.0" height="24" fill="#CBD5E1"/>
+<rect x="491.9" y="302" width="12.6" height="24" fill="#F59E0B"/>
+<rect x="504.4" y="302" width="4.1" height="24" fill="#DC2626"/>
+<rect x="508.6" y="302" width="7.1" height="24" fill="#1F2937"/>
+<rect x="515.6" y="302" width="4.0" height="24" fill="#CBD5E1"/>
+<rect x="519.7" y="302" width="6.3" height="24" fill="#1F2937"/>
+<rect x="525.9" y="302" width="15.3" height="24" fill="#CBD5E1"/>
+<rect x="541.3" y="302" width="6.2" height="24" fill="#F59E0B"/>
+<rect x="547.5" y="302" width="19.5" height="24" fill="#CBD5E1"/>
+<rect x="567.0" y="302" width="4.9" height="24" fill="#CBD5E1"/>
+<line x1="173.0" y1="333" x2="508.3" y2="333" stroke="#15803D" stroke-width="4"/>
+<text x="580.0" y="319" font-size="13" font-weight="700" fill="#111827">12:37</text>
+<rect x="24" y="357" width="8" height="34" rx="2" fill="#0891B2"/>
+<text x="40" y="372" font-size="15" font-weight="700" fill="#111827">GPT-6.3 Astra</text>
+<text x="40" y="389" font-size="12.5" fill="#4B5563">Codex CLI, run 2</text>
+<rect x="170.0" y="360" width="3.1" height="24" fill="#CBD5E1"/>
+<rect x="173.1" y="360" width="17.0" height="24" fill="#1F2937"/>
+<rect x="190.1" y="360" width="12.2" height="24" fill="#CBD5E1"/>
+<rect x="202.3" y="360" width="3.1" height="24" fill="#1F2937"/>
+<rect x="205.5" y="360" width="7.9" height="24" fill="#CBD5E1"/>
+<rect x="213.3" y="360" width="17.8" height="24" fill="#1F2937"/>
+<rect x="231.1" y="360" width="2.2" height="24" fill="#CBD5E1"/>
+<rect x="233.3" y="360" width="12.7" height="24" fill="#F59E0B"/>
+<rect x="246.1" y="360" width="7.7" height="24" fill="#CBD5E1"/>
+<rect x="253.8" y="360" width="18.3" height="24" fill="#1F2937"/>
+<rect x="272.1" y="360" width="4.2" height="24" fill="#F59E0B"/>
+<rect x="276.3" y="360" width="2.1" height="24" fill="#CBD5E1"/>
+<rect x="278.4" y="360" width="29.5" height="24" fill="#1F2937"/>
+<rect x="307.8" y="360" width="2.5" height="24" fill="#CBD5E1"/>
+<rect x="310.3" y="360" width="5.5" height="24" fill="#1F2937"/>
+<rect x="315.8" y="360" width="15.2" height="24" fill="#DC2626"/>
+<rect x="331.0" y="360" width="7.6" height="24" fill="#CBD5E1"/>
+<rect x="338.6" y="360" width="4.4" height="24" fill="#1F2937"/>
+<rect x="343.0" y="360" width="4.1" height="24" fill="#CBD5E1"/>
+<rect x="347.2" y="360" width="3.8" height="24" fill="#1F2937"/>
+<rect x="351.0" y="360" width="9.2" height="24" fill="#CBD5E1"/>
+<rect x="360.2" y="360" width="5.9" height="24" fill="#1F2937"/>
+<rect x="366.1" y="360" width="5.5" height="24" fill="#CBD5E1"/>
+<rect x="371.6" y="360" width="1.8" height="24" fill="#F59E0B"/>
+<rect x="373.4" y="360" width="23.3" height="24" fill="#CBD5E1"/>
+<rect x="396.7" y="360" width="16.2" height="24" fill="#1F2937"/>
+<rect x="412.9" y="360" width="5.1" height="24" fill="#F59E0B"/>
+<rect x="418.0" y="360" width="8.3" height="24" fill="#1F2937"/>
+<rect x="426.4" y="360" width="4.8" height="24" fill="#DC2626"/>
+<rect x="431.1" y="360" width="18.0" height="24" fill="#CBD5E1"/>
+<rect x="449.1" y="360" width="4.4" height="24" fill="#1F2937"/>
+<rect x="453.5" y="360" width="7.1" height="24" fill="#CBD5E1"/>
+<rect x="460.6" y="360" width="2.2" height="24" fill="#F59E0B"/>
+<rect x="462.9" y="360" width="10.8" height="24" fill="#1F2937"/>
+<rect x="473.7" y="360" width="5.6" height="24" fill="#CBD5E1"/>
+<rect x="479.3" y="360" width="2.9" height="24" fill="#CBD5E1"/>
+<line x1="178.9" y1="391" x2="363.0" y2="391" stroke="#0891B2" stroke-width="4"/>
+<text x="490.3" y="377" font-size="13" font-weight="700" fill="#111827">9:48</text>
+<rect x="24" y="415" width="8" height="34" rx="2" fill="#DB2777"/>
+<text x="40" y="430" font-size="15" font-weight="700" fill="#111827">GPT-6.3 Astra</text>
+<text x="40" y="447" font-size="12.5" fill="#4B5563">Freehand</text>
+<rect x="170.0" y="418" width="17.6" height="24" fill="#CBD5E1"/>
+<rect x="187.6" y="418" width="5.1" height="24" fill="#1F2937"/>
+<rect x="192.7" y="418" width="3.7" height="24" fill="#CBD5E1"/>
+<rect x="196.4" y="418" width="21.3" height="24" fill="#1F2937"/>
+<rect x="217.7" y="418" width="10.8" height="24" fill="#CBD5E1"/>
+<rect x="228.5" y="418" width="19.4" height="24" fill="#1F2937"/>
+<rect x="247.9" y="418" width="18.2" height="24" fill="#F59E0B"/>
+<rect x="266.1" y="418" width="8.4" height="24" fill="#CBD5E1"/>
+<rect x="274.5" y="418" width="37.0" height="24" fill="#1F2937"/>
+<rect x="311.6" y="418" width="13.2" height="24" fill="#F59E0B"/>
+<rect x="324.7" y="418" width="18.3" height="24" fill="#DC2626"/>
+<rect x="343.0" y="418" width="7.1" height="24" fill="#F59E0B"/>
+<rect x="350.1" y="418" width="28.1" height="24" fill="#CBD5E1"/>
+<rect x="378.3" y="418" width="6.4" height="24" fill="#F59E0B"/>
+<rect x="384.6" y="418" width="11.9" height="24" fill="#1F2937"/>
+<rect x="396.5" y="418" width="46.1" height="24" fill="#F59E0B"/>
+<rect x="442.7" y="418" width="18.0" height="24" fill="#CBD5E1"/>
+<rect x="460.7" y="418" width="9.0" height="24" fill="#1F2937"/>
+<rect x="469.7" y="418" width="8.6" height="24" fill="#F59E0B"/>
+<rect x="478.3" y="418" width="7.0" height="24" fill="#DC2626"/>
+<rect x="485.2" y="418" width="14.6" height="24" fill="#CBD5E1"/>
+<rect x="499.8" y="418" width="12.0" height="24" fill="#1F2937"/>
+<rect x="511.8" y="418" width="14.3" height="24" fill="#CBD5E1"/>
+<rect x="526.1" y="418" width="16.3" height="24" fill="#F59E0B"/>
+<rect x="542.4" y="418" width="8.0" height="24" fill="#1F2937"/>
+<rect x="550.5" y="418" width="3.4" height="24" fill="#CBD5E1"/>
+<line x1="170.0" y1="449" x2="485.2" y2="449" stroke="#DB2777" stroke-width="4"/>
+<text x="561.9" y="435" font-size="13" font-weight="700" fill="#111827">12:03</text>
+</svg>

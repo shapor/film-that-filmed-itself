@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 478" width="640" height="478" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Real actions found in each agent's own log">
+<rect width="640" height="478" fill="#FFFFFF"/>
+<text x="24" y="38" font-size="22" font-weight="700" fill="#111827">Real actions found in each agent's own log</text>
+<text x="24" y="62" font-size="14" fill="#4B5563">Commands run and files written, matched against the session record.</text>
+<rect x="24" y="93" width="8" height="34" rx="2" fill="#C2410C"/>
+<text x="40" y="108" font-size="15" font-weight="700" fill="#111827">Opus 5.5</text>
+<text x="40" y="125" font-size="12.5" fill="#4B5563">Claude Code</text>
+<rect x="170" y="97" width="330" height="26" rx="4" fill="#F3F4F6"/>
+<rect x="170" y="97" width="228.5" height="26" rx="4" fill="#C2410C"/>
+<text x="514" y="108" font-size="17" font-weight="700" fill="#111827">69%</text>
+<text x="514" y="125" font-size="12.5" fill="#4B5563">9 of 13 actions</text>
+<rect x="24" y="151" width="8" height="34" rx="2" fill="#7C3AED"/>
+<text x="40" y="166" font-size="15" font-weight="700" fill="#111827">Fable 5.2</text>
+<text x="40" y="183" font-size="12.5" fill="#4B5563">Claude Code</text>
+<rect x="170" y="155" width="330" height="26" rx="4" fill="#F3F4F6"/>
+<rect x="170" y="155" width="288.8" height="26" rx="4" fill="#7C3AED"/>
+<text x="514" y="166" font-size="17" font-weight="700" fill="#111827">88%</text>
+<text x="514" y="183" font-size="12.5" fill="#4B5563">14 of 16 actions</text>
+<rect x="24" y="209" width="8" height="34" rx="2" fill="#2563EB"/>
+<text x="40" y="224" font-size="15" font-weight="700" fill="#111827">Gemini 4 Neon</text>
+<text x="40" y="241" font-size="12.5" fill="#4B5563">Antigravity CLI</text>
+<rect x="170" y="213" width="330" height="26" rx="4" fill="#F3F4F6"/>
+<rect x="170" y="213" width="193.4" height="26" rx="4" fill="#2563EB"/>
+<text x="514" y="224" font-size="17" font-weight="700" fill="#111827">59%</text>
+<text x="514" y="241" font-size="12.5" fill="#4B5563">17 of 29 actions</text>
+<rect x="24" y="267" width="8" height="34" rx="2" fill="#15803D"/>
+<text x="40" y="282" font-size="15" font-weight="700" fill="#111827">GPT-6.3 Astra</text>
+<text x="40" y="299" font-size="12.5" fill="#4B5563">Codex CLI, run 1</text>
+<rect x="170" y="271" width="330" height="26" rx="4" fill="#F3F4F6"/>
+<rect x="170" y="271" width="330.0" height="26" rx="4" fill="#15803D"/>
+<text x="514" y="282" font-size="17" font-weight="700" fill="#111827">100%</text>
+<text x="514" y="299" font-size="12.5" fill="#4B5563">38 of 38 actions</text>
+<rect x="24" y="325" width="8" height="34" rx="2" fill="#0891B2"/>
+<text x="40" y="340" font-size="15" font-weight="700" fill="#111827">GPT-6.3 Astra</text>
+<text x="40" y="357" font-size="12.5" fill="#4B5563">Codex CLI, run 2</text>
+<rect x="170" y="329" width="330" height="26" rx="4" fill="#F3F4F6"/>
+<rect x="170" y="329" width="321.1" height="26" rx="4" fill="#0891B2"/>
+<text x="514" y="340" font-size="17" font-weight="700" fill="#111827">97%</text>
+<text x="514" y="357" font-size="12.5" fill="#4B5563">36 of 37 actions</text>
+<rect x="24" y="383" width="8" height="34" rx="2" fill="#DB2777"/>
+<text x="40" y="398" font-size="15" font-weight="700" fill="#111827">GPT-6.3 Astra</text>
+<text x="40" y="415" font-size="12.5" fill="#4B5563">Freehand</text>
+<rect x="170" y="387" width="330" height="26" rx="4" fill="#F3F4F6"/>
+<rect x="170" y="387" width="330.0" height="26" rx="4" fill="#DB2777"/>
+<text x="514" y="398" font-size="17" font-weight="700" fill="#111827">100%</text>
+<text x="514" y="415" font-size="12.5" fill="#4B5563">37 of 37 actions</text>
+</svg>

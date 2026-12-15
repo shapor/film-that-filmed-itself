@@ -4,7 +4,7 @@ Each agent was started in a scratch folder (a checkout of an unrelated repo, whi
 
 > Read COMMON.md and then TASK.md and do exactly what they say. Your NAME is selffilm-<model>. Put your working files in a new subfolder called build/. Do not ask questions; decide and finish.
 
-The first run (GPT-6.3 Astra in Codex) used the same two files with the model named in them; the wording was then made model-neutral for the others. Local paths are replaced with placeholders below.
+The first run (GPT-6.3 Astra in Codex, run 1) used the same two files with the model named in them; the wording was then made model-neutral for the others. Local paths are replaced with placeholders below.
 
 ## TASK.md
 
